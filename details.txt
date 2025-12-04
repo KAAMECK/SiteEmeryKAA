@@ -1,0 +1,15 @@
+/mon-site/
+│
+├── index.html
+├── styles.css
+├── assets/
+│   ├── logo-nec.png
+│   ├── hero.jpg
+│   └── annexes/
+│       ├── panneaux.jpg
+│       ├── pompe-solaire.jpg
+│       ├── 
+│       ├── 
+│       ├── 
+│       ├── 
+│       └── 
